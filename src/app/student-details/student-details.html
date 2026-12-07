@@ -1,0 +1,7 @@
+<h2>Student Details</h2>
+<p><strong>Name:</strong> {{ student().name | titlecase }}</p>
+<p><strong>Email:</strong> {{ student().email }}</p>
+<p><strong>Age:</strong> {{ student().age }}</p>
+<p><strong>Department:</strong> {{ student().department }}</p>
+<p><strong>Status:</strong> {{ student().status | statusLabel }}</p>
+<button (click)="onBack()">← Back</button>
